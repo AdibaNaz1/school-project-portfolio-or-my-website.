@@ -1,1 +1,1 @@
-# school-project-portfolio-or-my-website.
+# web-project-portfolio-or-my-website.
